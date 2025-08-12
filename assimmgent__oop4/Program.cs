@@ -21,3 +21,7 @@
 #region Q6
 //a) Yes
 #endregion
+
+#region Q7
+//b) No, all members are implicitly public
+#endregion
