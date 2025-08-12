@@ -1,10 +1,3 @@
-﻿namespace assimmgent__oop4
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
-    }
-}
+﻿#region Q1
+//b) To define a blueprint for a class
+#endregion
