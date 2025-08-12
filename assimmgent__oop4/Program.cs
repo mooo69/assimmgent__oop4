@@ -25,3 +25,7 @@
 #region Q7
 //b) No, all members are implicitly public
 #endregion
+
+#region Q8
+//a) To hide the interface members from outside access
+#endregion
