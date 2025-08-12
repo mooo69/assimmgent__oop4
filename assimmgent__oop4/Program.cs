@@ -34,3 +34,7 @@
 // b) No, interfaces cannot have constructors
 
 #endregion
+
+#region Q10
+//c) By separating interface names with commas
+#endregion
